@@ -54,7 +54,7 @@ export default function Hero({ lang }) {
               <div className="aspect-[4/5] overflow-hidden rounded-md">
                 <img
                   src={IMAGES.hero}
-                  alt="Apartment dining area"
+                  alt="Apartment entryway and dining area"
                   className="w-full h-full object-cover"
                   data-testid="hero-image"
                 />
@@ -63,7 +63,7 @@ export default function Hero({ lang }) {
                 <img src={IMAGES.bedroom} alt="Bedroom" className="w-full h-full object-cover" />
               </div>
               <div className="hidden md:block absolute -top-6 -right-6 w-36 h-36 overflow-hidden rounded-md border-[6px] border-[#FAFAFA] shadow-sm">
-                <img src={IMAGES.hallway} alt="Hallway" className="w-full h-full object-cover" />
+                <img src={IMAGES.dining} alt="Dining area" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>

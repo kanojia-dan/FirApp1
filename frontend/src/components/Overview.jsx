@@ -16,6 +16,7 @@ export default function Overview({ lang }) {
           <p>{T.overview_p1}</p>
           <p>{T.overview_p2}</p>
           <p>{T.overview_p3}</p>
+          <p>{T.overview_p4}</p>
         </div>
       </div>
     </section>

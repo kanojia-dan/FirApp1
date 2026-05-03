@@ -26,7 +26,7 @@ export default function Gallery({ lang }) {
             <img src={IMAGES.bathroom} alt="Bathroom" className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-700" data-testid="gallery-img-4" />
           </div>
           <div className="col-span-6 md:col-span-2 aspect-square overflow-hidden rounded-md">
-            <img src={IMAGES.hero} alt="Dining" className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-700" data-testid="gallery-img-5" />
+            <img src={IMAGES.dining} alt="Dining" className="w-full h-full object-cover hover:scale-[1.02] transition-transform duration-700" data-testid="gallery-img-5" />
           </div>
         </div>
       </div>
