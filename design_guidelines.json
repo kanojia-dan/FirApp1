@@ -1,0 +1,91 @@
+{
+  "project_name": "Berlin Spandau Apartment Listing",
+  "domain": "Real Estate / Apartment Listing",
+  "theme": "light",
+  "archetype": "1 - Organic & Earthy (Modern Scandinavian)",
+  "design_philosophy": "Simplicity, functionality, clean lines, and natural integration. Ample white space, airy layouts, calm geometric forms, and high-quality photography as the hero. A trustworthy and premium feel is essential to justify comprehensive personal data collection.",
+  "colors": {
+    "background": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "surface_secondary": "#F3F4F1",
+    "primary": "#2D332F",
+    "primary_hover": "#424A45",
+    "accent": "#A3B1A6",
+    "text_primary": "#1A1C1A",
+    "text_secondary": "#5C615D",
+    "border": "#E6E8E6"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-light text-primary",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-medium text-primary",
+    "h3": "text-xl sm:text-2xl font-medium text-primary",
+    "body": "text-base text-text_secondary leading-relaxed",
+    "labels": "text-xs tracking-[0.2em] uppercase font-semibold text-text_secondary"
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": "Bento-style grids for amenities and gallery. Asymmetrical layouts with generous negative space (gap-8 to gap-16) to avoid cluttered feel.",
+    "border_radius": "Subtle roundness: rounded-sm or rounded-md (max 8px) to reflect modern Scandinavian geometry."
+  },
+  "surface_strategies": {
+    "header": "Crystal Glass style: backdrop-blur-xl bg-white/80 with subtle border-b border-border.",
+    "cards": "Flat background (surface_secondary), 1px subtle border, no shadow by default. Hover states add slight lift (-translate-y-1) and shadow-sm.",
+    "form_container": "Solid surface (#FFFFFF) with a delicate border (#E6E8E6) and generous internal padding (p-8 to p-12) to ensure clarity during data entry."
+  },
+  "images": {
+    "gallery_and_hero": [
+      {
+        "url": "https://customer-assets.emergentagent.com/job_cc93985d-3756-4c5d-8ed1-95f85d36417e/artifacts/njyreqrc_IMG-20260110-WA0008.jpg",
+        "description": "Dining area with tall table and chairs",
+        "category": "hero_primary",
+        "usage": "Use as the main hero background or prominent split-screen visual. Limit overlay to bg-black/20 maximum."
+      },
+      {
+        "url": "https://customer-assets.emergentagent.com/job_cc93985d-3756-4c5d-8ed1-95f85d36417e/artifacts/6o3n3i9m_null-20260208-WA0009.jpg",
+        "description": "Bedroom with queen bed",
+        "category": "gallery",
+        "usage": "Use prominently in the image gallery section."
+      },
+      {
+        "url": "https://customer-assets.emergentagent.com/job_cc93985d-3756-4c5d-8ed1-95f85d36417e/artifacts/t70gh6v2_IMG-20260110-WA0006.jpg",
+        "description": "Small bedroom/home office with desk",
+        "category": "gallery",
+        "usage": "Include in the bento grid gallery or carousel."
+      },
+      {
+        "url": "https://customer-assets.emergentagent.com/job_cc93985d-3756-4c5d-8ed1-95f85d36417e/artifacts/n63ejcqo_IMG-20260110-WA0004.jpg",
+        "description": "Bathroom with walk-in shower",
+        "category": "gallery",
+        "usage": "Include in the bento grid gallery or carousel."
+      },
+      {
+        "url": "https://customer-assets.emergentagent.com/job_cc93985d-3756-4c5d-8ed1-95f85d36417e/artifacts/at1v3vrw_IMG-20260110-WA0005.jpg",
+        "description": "Hallway with round mirror",
+        "category": "gallery",
+        "usage": "Include in the bento grid gallery or carousel."
+      }
+    ]
+  },
+  "components_and_tech": {
+    "icons": "lucide-react (use thin stroke-width where possible to match minimalist aesthetic).",
+    "forms": "Shadcn UI (Input, Select, Checkbox, Textarea, Form) - customize for a clean look with minimal border-radius. Form must include 30+ fields (Personal, Visa, Income, Employment, References).",
+    "language_toggle": "Custom subtle toggle switch in the header (EN / DE).",
+    "pricing_card": "Minimalist card highlighting total rent (1600 EUR) with a clear, subtle breakdown list (1100 cold + 300 operating + 200 kitchen/furniture) below. Do not use heavy drop shadows.",
+    "motion": "Framer Motion for page load fade-ins and subtle scroll reveal on images (staggered). Avoid aggressive animations to maintain a calm vibe."
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure minimum 4.5:1 contrast for all text against backgrounds.",
+    "data_testid": "MANDATORY. Attach data-testid to every interactive element (e.g., data-testid='tenant-form-submit', data-testid='lang-toggle-en', data-testid='input-first-name')."
+  },
+  "instructions_to_main_agent": [
+    "Build a single-page application combining a premium marketing flow with a heavy data-collection form.",
+    "Implement EN/DE translation state logic for all textual content. Do not leave any hardcoded un-toggleable strings.",
+    "Do NOT use placeholder images; rely entirely on the 5 provided URLs.",
+    "Ensure the comprehensive tenant application form is divided into logical sections/steps (Personal, Income, References, etc.) so as not to overwhelm the applicant.",
+    "Include mandatory GDPR consent and privacy policy checkboxes before submission.",
+    "Format transit and location highlights (Edeka, M49/X34, S3/S9, U2/U7) distinctly to stand out in the location description."
+  ]
+}
